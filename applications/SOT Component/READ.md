@@ -1,0 +1,1 @@
+SOT Component version
